@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>기록의 철학 | Zen Modern Record</title>
+    <meta name="description" content="나를 기록하고 통찰을 얻는 프리미엄 명상 기록 공간">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="app-container">
+        <!-- Screens will be injected here -->
+    </div>
+
+    <!-- Premium Modal Container -->
+    <div id="modal-container">
+        <div id="modal-content"></div>
+    </div>
+
+    <nav id="bottom-nav">
+        <div class="nav-item active" onclick="navigateTo('home')">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-label">홈</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('timeline')">
+            <span class="nav-icon">📁</span>
+            <span class="nav-label">궤적</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('insight')">
+            <span class="nav-icon">📊</span>
+            <span class="nav-label">인사이트</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('settings')">
+            <span class="nav-icon">⚙️</span>
+            <span class="nav-label">설정</span>
+        </div>
+    </nav>
+
+    <div id="toast-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
